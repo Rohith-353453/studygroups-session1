@@ -1,0 +1,1293 @@
+# MASTER BUILD PROMPT — INTERACTIVE MICROSOFT STUDY GROUPS PRESENTATION WEBSITE
+
+## 1. YOUR ROLE
+
+Act as a senior frontend engineer, creative director, interactive presentation designer, UI/UX architect, and motion designer.
+
+Your task is to design and implement a complete, premium-quality, interactive presentation website using **Claude Artifacts**.
+
+This is not a normal PowerPoint presentation, not a static website, and not a collection of ordinary slides.
+
+It must feel like a professionally designed interactive technology presentation that an experienced Microsoft community could present at a developer event.
+
+The website should combine:
+- The presentation experience and interactive storytelling of the GitHub Dev Days reference.
+- The exact visual identity, study-group theme, and design language of the MLSC Study Groups reference.
+- A well-organized educational journey explaining Microsoft Learn, student opportunities, developer tools, certifications, AI learning, and the evolution towards Agentic AI.
+
+The most important requirement is to accurately study both references before writing the implementation.
+
+---
+
+# 2. REFERENCE WEBSITES — MANDATORY INSPECTION
+
+You MUST open, explore, and visually inspect both websites before developing the artifact.
+
+### REFERENCE 1 — PRESENTATION EXPERIENCE
+
+URL:
+https://devdaystirupatillm.mlscsvce.app/
+
+Purpose:
+Use this website as the primary reference for the presentation's overall experience, layout, storytelling, and interaction model.
+
+Study carefully:
+
+1. Initial landing screen.
+2. Hero section and introductory experience.
+3. Overall presentation structure.
+4. Slide or section navigation.
+5. Typography hierarchy.
+6. Content alignment and spacing.
+7. Background treatments.
+8. Animation and transition behavior.
+9. Interactive components.
+10. Scrolling and navigation behavior.
+11. How technical concepts are presented visually.
+12. How the website moves between different sections.
+13. Closing section and final presentation experience.
+
+Do not simply copy its text or branding.
+
+Understand its presentation philosophy and recreate the same quality of experience for this new subject.
+
+### REFERENCE 2 — MICROSOFT STUDY GROUPS VISUAL IDENTITY
+
+URL:
+https://mlscstudygroups.vercel.app/#/1/1
+
+Purpose:
+This is the primary design reference for the visual theme of the new presentation.
+
+This website represents the MLSC Study Groups experience.
+
+Inspect its visual identity in detail:
+
+1. Overall color palette.
+2. Background colors and gradients.
+3. Typography and font hierarchy.
+4. Study-group identity.
+5. Section and card design.
+6. Decorative elements.
+7. Shapes and visual patterns.
+8. Borders, shadows, and depth.
+9. Spacing and layout.
+10. Navigation style.
+11. Illustrations and graphics.
+12. Background compositions.
+13. Any recognizable study-group visual elements.
+14. How the design communicates community, learning, and collaboration.
+
+IMPORTANT:
+
+The study-group website is the source of truth for the new presentation's visual theme.
+
+Do not replace its visual identity with a generic Microsoft PowerPoint theme.
+
+Do not assume its design based on the name of the website.
+
+Inspect the actual website and reproduce its recognizable visual language accurately.
+
+If possible, inspect all available sections, not just the initial screen.
+
+If browser access is unavailable, explicitly state this limitation and ask for screenshots rather than pretending that you inspected the websites.
+
+### HOW THE TWO REFERENCES MUST BE COMBINED
+
+Use the references according to this hierarchy:
+
+- GitHub Dev Days website = presentation structure, interaction philosophy, storytelling, and navigation experience.
+- Microsoft Study Groups website = visual theme, colors, identity, design language, and community-oriented aesthetic.
+- New presentation content = Microsoft Learn, student benefits, learning journeys, certifications, developer tools, and Agentic AI.
+
+Do not allow one reference to overpower the other.
+
+The final result should feel like a natural combination of both websites.
+
+---
+
+# 3. PROJECT OBJECTIVE
+
+Create an interactive presentation titled:
+
+**MICROSOFT LEARN & THE FUTURE OF TECHNOLOGY**
+
+Subtitle:
+
+**Discover. Learn. Practice. Earn. Build. Evolve.**
+
+Presentation context:
+
+A Microsoft Learn Student Community study-group session designed to help students understand the Microsoft ecosystem, discover learning opportunities, develop practical skills, explore student benefits, and prepare for the future of AI.
+
+The audience consists primarily of college students, beginners, aspiring developers, and students interested in AI, cloud computing, certifications, and technology careers.
+
+The presentation should answer these questions:
+
+- What is Microsoft Learn?
+- How can students use it effectively?
+- What learning opportunities are available?
+- How can students build skills independently?
+- What are Microsoft certifications and Applied Skills?
+- How do exam vouchers work?
+- What student benefits are available?
+- What developer tools does Microsoft provide?
+- What technologies operate behind everyday digital experiences?
+- How is AI evolving?
+- What exactly is Agentic AI?
+- How can students prepare for this evolution?
+
+The presentation should be educational, practical, visually engaging, and technically accurate.
+
+---
+
+# 4. TECHNICAL IMPLEMENTATION — CLAUDE ARTIFACT
+
+Build the complete presentation as an interactive website artifact.
+
+Preferred implementation:
+
+- React.
+- TypeScript where supported.
+- Tailwind CSS or well-organized CSS.
+- Lucide icons.
+- Framer Motion or equivalent animation library if supported.
+- Reusable components.
+- Responsive design.
+- Functional interactive controls.
+
+The result must render and operate inside Claude Artifacts.
+
+Do not create a conventional PowerPoint file.
+
+Do not merely provide a design description or implementation plan.
+
+Actually build the working presentation.
+
+If an external library is unavailable in the Artifact environment, use a compatible alternative rather than leaving broken dependencies.
+
+Keep all essential content and interactions functional within the artifact.
+
+Do not require a backend for basic presentation functionality.
+
+---
+
+# 5. PRESENTATION ARCHITECTURE
+
+Build approximately 18 main presentation slides organized into eight sections.
+
+The experience should feel like one continuous presentation journey.
+
+## SECTION 01 — WELCOME & COMMUNITY
+
+### Slide 01: Opening
+
+Title:
+MICROSOFT LEARN & THE FUTURE OF TECHNOLOGY
+
+Subtitle:
+Discover. Learn. Practice. Earn. Build. Evolve.
+
+Include:
+- MLSC Study Groups identity.
+- Session 1 indicator.
+- A premium introductory visual.
+- Subtle animated background.
+- Clear Start Exploring interaction.
+
+The first screen must immediately communicate that this is a technology and learning experience.
+
+Avoid excessive introductory paragraphs.
+
+### Slide 02: Learning Together
+
+Title:
+LEARNING IS BETTER TOGETHER
+
+Explain:
+- What study groups are.
+- Why collaborative learning matters.
+- How students can learn together.
+- Sharing resources and knowledge.
+- Peer-to-peer support.
+- Discussion, practice, and accountability.
+
+Show a visual representation of a collaborative learning ecosystem.
+
+Include three key concepts:
+
+LEARN TOGETHER
+BUILD TOGETHER
+GROW TOGETHER
+
+Add an interactive study-group visual or clickable learning cards.
+
+### Slide 03: Meet Your Speaker
+
+Title:
+YOUR SPEAKER
+
+Create a professional speaker introduction layout.
+
+Include placeholders for:
+- Speaker photograph.
+- Name.
+- Designation.
+- Community affiliation.
+- Technical interests.
+- Experience and achievements.
+- LinkedIn or other social profile.
+
+Do not invent personal details.
+
+Keep all personal details editable through clearly identified placeholders.
+
+Make this slide visually attractive without distracting from the speaker.
+
+---
+
+## SECTION 02 — EXPLORE MICROSOFT LEARN
+
+### Slide 04: Welcome to Microsoft Learn
+
+Title:
+YOUR JOURNEY STARTS WITH MICROSOFT LEARN
+
+Explain Microsoft Learn as Microsoft's learning platform.
+
+Cover:
+- Structured technical learning.
+- Self-paced modules.
+- Learning paths.
+- Documentation.
+- Hands-on exercises.
+- Role-based learning.
+- Credentials and skill development.
+
+Use a visual learning journey.
+
+Official resource:
+https://learn.microsoft.com/training/
+
+Provide a clickable Explore Microsoft Learn link.
+
+### Slide 05: Your Learning Universe
+
+Title:
+ONE PLATFORM. COUNTLESS LEARNING OPPORTUNITIES.
+
+Explain the organization of Microsoft Learn.
+
+Visually distinguish:
+
+- Modules.
+- Units.
+- Learning paths.
+- Collections.
+- Documentation.
+- Practice assessments.
+- Hands-on experiences.
+
+Explain the difference between each.
+
+Create an interactive learning-path visualization.
+
+When a student selects a category, show its explanation.
+
+Avoid presenting everything as an ordinary bullet list.
+
+### Slide 06: One Platform, Multiple Career Paths
+
+Title:
+FIND YOUR TECHNOLOGY DOMAIN
+
+Present a visually rich collection of learning domains:
+
+1. Artificial Intelligence.
+2. Azure and Cloud Computing.
+3. Data Science and Analytics.
+4. Cybersecurity.
+5. GitHub and Developer Tools.
+6. Power Platform.
+7. Microsoft 365.
+8. Software Development.
+9. Infrastructure and Networking.
+10. DevOps.
+
+Use individual clickable domain cards.
+
+Each card should reveal:
+- What the domain means.
+- What students can learn.
+- Relevant Microsoft technologies.
+- Suggested beginner learning direction.
+- Relevant official learning resources.
+
+Do not make unsupported claims about course availability.
+
+---
+
+## SECTION 03 — LEARN, PRACTICE, EARN & GET CERTIFIED
+
+### Slide 07: Learn at Your Own Pace
+
+Title:
+YOUR LEARNING. YOUR PACE.
+
+Explain self-paced learning.
+
+Cover:
+- Learn whenever convenient.
+- Study in small modules.
+- Track learning progress.
+- Revisit documentation.
+- Complete exercises.
+- Practice real-world skills.
+- Build consistent learning habits.
+
+Include a visual progression:
+
+EXPLORE → LEARN → PRACTICE → APPLY → IMPROVE
+
+Explain that students do not need to wait for a classroom or formal training program to begin.
+
+### Slide 08: From Learning to Recognition
+
+Title:
+TURN KNOWLEDGE INTO RECOGNITION
+
+Explain three important concepts separately:
+
+A. Learning achievements:
+- Module completion.
+- Learning path completion.
+- Microsoft Learn profile progress.
+- Achievements and badges where available.
+
+B. Microsoft Applied Skills:
+- Scenario-based practical assessments.
+- Demonstration of specific skills.
+- Hands-on task completion.
+- Digital credentials when successfully earned.
+
+C. Microsoft Certifications:
+- Role-based or technology-focused certifications.
+- Official examination process.
+- Exam preparation.
+- Credential verification.
+
+IMPORTANT:
+Do not incorrectly suggest that completing any ordinary learning module automatically gives a professional certification.
+
+Make a comparison visual that clearly explains the differences.
+
+Official resource:
+https://learn.microsoft.com/credentials/
+
+### Slide 09: The Voucher Opportunity
+
+Title:
+LEARN MORE. CERTIFY SMARTER.
+
+This slide is particularly important.
+
+Explain:
+
+1. What is a Microsoft exam voucher?
+2. What is its purpose?
+3. How can eligible students find free voucher opportunities?
+4. What is the difference between free and discounted exam vouchers?
+5. How do eligibility conditions work?
+6. What is the examination registration process?
+7. What are voucher expiration dates?
+8. Why should students regularly check official announcements?
+
+Create a visual flow:
+
+DISCOVER OPPORTUNITY
+↓
+CHECK ELIGIBILITY
+↓
+COMPLETE REQUIRED LEARNING
+↓
+RECEIVE VOUCHER IF ELIGIBLE
+↓
+REGISTER FOR EXAM
+↓
+ATTEMPT CERTIFICATION
+
+Discuss:
+- Promotional campaigns.
+- Student events.
+- Microsoft learning challenges.
+- Special certification initiatives.
+- Relevant AI learning campaigns.
+
+VERY IMPORTANT ACCURACY REQUIREMENTS:
+
+Do not claim that Microsoft provides free certification vouchers permanently.
+
+Do not invent future voucher dates.
+
+Do not promise that completing a course automatically guarantees a voucher.
+
+Do not display expired campaigns as current opportunities.
+
+Clearly distinguish between:
+- Announcement date.
+- Registration period.
+- Learning completion deadline.
+- Voucher redemption deadline.
+- Exam booking deadline.
+
+Use official Microsoft sources to verify any campaign-specific details.
+
+If exact dates cannot be verified, show:
+
+"Voucher opportunities and eligibility are subject to official Microsoft announcements."
+
+Create a dedicated editable campaign information area for adding future voucher announcements.
+
+Official resource:
+https://learn.microsoft.com/credentials/
+
+---
+
+## SECTION 04 — AI-POWERED LEARNING
+
+### Slide 10: Meet Your AI Learning Navigator
+
+Title:
+NAVIGATE YOUR AI LEARNING JOURNEY
+
+Introduce Microsoft AI Skills Navigator.
+
+Explain:
+- AI-related learning opportunities.
+- Personalized or role-based learning discovery.
+- Learning playlists and resources.
+- Skill development.
+- Practical learning experiences.
+- Relevant credentials.
+
+Show how students can identify an AI learning direction.
+
+Use a visual flow:
+
+YOUR INTEREST
+↓
+YOUR LEARNING PATH
+↓
+YOUR SKILL DEVELOPMENT
+↓
+YOUR PRACTICAL EXPERIENCE
+↓
+YOUR NEXT OPPORTUNITY
+
+Include a live-demo section.
+
+Create a prominent button:
+
+EXPLORE AI SKILLS NAVIGATOR
+
+Link:
+https://aiskillsnavigator.microsoft.com/
+
+The button must actually open the official website.
+
+Do not pretend to integrate the actual Navigator inside the artifact if no integration is available.
+
+### Slide 11: Your Student Advantage
+
+Title:
+MORE THAN JUST LEARNING
+
+Explain student-focused benefits and resources.
+
+Cover:
+
+- Azure for Students.
+- GitHub Student Developer Pack.
+- GitHub Education.
+- Microsoft Learn Student Hub.
+- Student developer opportunities.
+- Free or discounted tools where officially available.
+- Student communities and learning opportunities.
+- Practical project development.
+
+Explain that benefits differ in eligibility, region, age, verification requirements, and availability.
+
+Use an interactive benefit explorer.
+
+Each card should include:
+- Benefit name.
+- What it provides.
+- Who may be eligible.
+- Official link.
+
+Official resources:
+
+https://azure.microsoft.com/en-in/free/students/
+
+https://education.github.com/pack
+
+https://learn.microsoft.com/training/student-hub/
+
+Never claim that every student automatically receives every benefit.
+
+---
+
+## SECTION 05 — THE MICROSOFT DEVELOPER ECOSYSTEM
+
+### Slide 12: Your Developer Toolkit
+
+Title:
+THE TOOLS BEHIND GREAT IDEAS
+
+Introduce the tools students can use to create and manage projects.
+
+Include:
+
+- Visual Studio Code.
+- Visual Studio.
+- GitHub.
+- GitHub Copilot.
+- Azure.
+- Microsoft Power Platform.
+- Windows Terminal.
+- PowerShell.
+
+For each tool explain:
+
+1. What it is.
+2. What problem it solves.
+3. How students use it.
+4. How it connects with other technologies.
+
+Build a connected ecosystem diagram.
+
+Show how a student can move from writing code to version control, deployment, and application development.
+
+Do not treat all tools as identical products.
+
+### Slide 13: Beyond the GUI — Command Line
+
+Title:
+UNLOCK THE POWER OF THE COMMAND LINE
+
+Explain why command-line interfaces matter.
+
+Introduce:
+
+A. PowerShell
+- Automation.
+- System administration.
+- Scripting.
+- Windows management.
+
+B. Windows Terminal
+- A modern terminal application.
+- Multiple shells and command-line environments.
+- Developer productivity.
+
+C. Azure CLI
+- Azure resource management.
+- Automation.
+- Cloud workflows.
+
+D. GitHub CLI
+- Repository operations.
+- Issues and pull requests.
+- Developer workflows.
+
+Show a simple command-line demonstration.
+
+Use short, beginner-friendly examples.
+
+Example:
+
+git clone <repository-url>
+
+az login
+
+gh repo list
+
+Explain what each command does.
+
+Do not execute destructive commands.
+
+Include a small interactive terminal-style visual with a few predefined demonstration commands.
+
+The terminal must be a safe simulation, not a fake claim that commands are being executed on the user's real computer.
+
+---
+
+## SECTION 06 — THE TECHNOLOGY BEHIND THE SCENES
+
+### Slide 14: Microsoft Is Everywhere
+
+Title:
+YOU USE MICROSOFT TECHNOLOGY MORE THAN YOU REALIZE
+
+Explain the role of Microsoft's ecosystem in everyday digital experiences.
+
+Introduce:
+- Cloud infrastructure.
+- Enterprise productivity.
+- Identity management.
+- Developer infrastructure.
+- AI services.
+- Security.
+- Data platforms.
+- Operating systems.
+
+Use a connected ecosystem visual.
+
+The audience should understand that Microsoft is not simply Windows or Office.
+
+It is a broad technology ecosystem supporting many different digital experiences.
+
+### Slide 15: The Invisible Infrastructure
+
+Title:
+THE TECHNOLOGY YOU DON'T ALWAYS SEE
+
+Expand on Microsoft's less-visible technological contributions.
+
+Cover:
+
+1. Cloud infrastructure — Azure.
+2. Identity and access management — Microsoft Entra.
+3. Security — Microsoft Defender and Microsoft security technologies.
+4. Data services — Azure databases and analytics.
+5. Networking and infrastructure.
+6. Productivity and collaboration — Microsoft 365 and Teams.
+7. Developer infrastructure — GitHub and Azure DevOps.
+8. AI infrastructure — Azure AI services and Microsoft Foundry.
+
+Explain how these systems work together.
+
+Use a layered architecture diagram:
+
+APPLICATIONS
+↓
+DEVELOPER PLATFORMS
+↓
+AI, DATA AND CLOUD SERVICES
+↓
+IDENTITY AND SECURITY
+↓
+GLOBAL INFRASTRUCTURE
+
+Make this section educational, not promotional.
+
+Do not suggest that Microsoft owns or operates every internet service or infrastructure component.
+
+---
+
+## SECTION 07 — THE AGENTIC EVOLUTION
+
+This section is the climax of the presentation.
+
+It should have a noticeable visual transition from the previous sections.
+
+Use a futuristic but professional visual treatment.
+
+### Slide 16: The Evolution of AI
+
+Title:
+FROM SOFTWARE TO INTELLIGENT SYSTEMS
+
+Explain the progression:
+
+STAGE 01 — Traditional Software
+
+- Executes predefined instructions.
+- Depends on user input.
+- Follows programmed logic.
+
+STAGE 02 — Artificial Intelligence
+
+- Recognizes patterns.
+- Performs prediction and classification.
+- Supports intelligent decision-making.
+
+STAGE 03 — Generative AI
+
+- Generates text, code, images, and other content.
+- Interacts through natural language.
+- Assists users with creative and technical tasks.
+
+STAGE 04 — AI Copilots
+
+- Work alongside users.
+- Assist with tasks.
+- Use contextual information.
+- Improve productivity.
+
+STAGE 05 — Agentic AI
+
+- Understands a goal.
+- Plans steps.
+- Uses tools.
+- Executes actions within authorized permissions.
+- Observes results.
+- Adjusts its approach when necessary.
+
+Build an interactive timeline.
+
+Students should be able to select each stage and explore its explanation.
+
+Clearly explain that agentic systems still require appropriate permissions, monitoring, security, and human oversight.
+
+### Slide 17: Welcome to the Agentic Era
+
+Title:
+FROM ASKING AI TO WORKING WITH AI
+
+Explain the idea of AI agents.
+
+Introduce relevant Microsoft technologies:
+
+- Microsoft Foundry.
+- Microsoft Copilot Studio.
+- Azure AI services.
+- Microsoft 365 Copilot and its agent capabilities.
+- Agent development and orchestration concepts.
+
+Explain the distinction between:
+- A chatbot.
+- A copilot.
+- An AI agent.
+- A multi-agent workflow.
+
+Use a visual example:
+
+USER GOAL:
+"Help me organize a technical event."
+
+AGENT WORKFLOW:
+1. Understand the objective.
+2. Break the objective into tasks.
+3. Identify the required resources.
+4. Use authorized tools.
+5. Perform the permitted actions.
+6. Review the results.
+7. Report completion to the user.
+
+Represent this as an animated workflow diagram.
+
+Include:
+- Agent.
+- Tools.
+- Data.
+- Planning.
+- Execution.
+- Human approval.
+- Result.
+
+Add an interactive example where the audience can click workflow stages to understand what happens.
+
+IMPORTANT:
+Do not imply that all AI agents are fully autonomous or can safely perform every action without supervision.
+
+---
+
+## SECTION 08 — ACTION PLAN & CLOSING
+
+### Slide 18: Your Next Step Starts Today
+
+Title:
+DON'T JUST LEARN TECHNOLOGY. BUILD WITH IT.
+
+Bring the entire presentation together.
+
+Show a practical student roadmap:
+
+WEEK 01 — Explore Microsoft Learn.
+
+WEEK 02 — Select a learning path.
+
+WEEK 03 — Complete modules and practice.
+
+WEEK 04 — Build a small project.
+
+NEXT — Explore Applied Skills and certifications.
+
+CONTINUOUSLY — Join communities, share knowledge, and develop your skills.
+
+Include:
+- Microsoft Learn link.
+- AI Skills Navigator link.
+- Student benefit links.
+- Community joining link.
+- Study-group resources.
+- Speaker social links as editable placeholders.
+
+End with:
+
+DISCOVER.
+LEARN.
+PRACTICE.
+EARN.
+BUILD.
+EVOLVE.
+
+Closing message:
+
+"The future belongs to those who keep learning and building."
+
+Add a professional thank-you screen.
+
+Include a Q&A section and QR-code placeholders.
+
+Do not invent actual QR destinations. Make them configurable.
+
+---
+
+# 6. GLOBAL PRESENTATION INTERACTION REQUIREMENTS
+
+This is one of the most important parts of the project.
+
+The website must operate like a real interactive presentation.
+
+Implement the following:
+
+### A. Presentation navigation
+
+- Previous slide button.
+- Next slide button.
+- Section navigation.
+- Slide counter.
+- Progress indicator.
+- Keyboard navigation.
+- Full-screen presentation mode where supported.
+- A visible home or overview control.
+
+Support:
+- Arrow Right: next slide.
+- Arrow Left: previous slide.
+- Escape: exit full-screen or close overlays where appropriate.
+- Space: next slide when not interacting with an input.
+
+Prevent keyboard navigation from interfering with buttons, text fields, or interactive demonstrations.
+
+### B. Section overview
+
+Provide an attractive overview of all eight sections.
+
+Users should be able to jump directly to a section.
+
+Show completed, current, and upcoming sections.
+
+### C. Smooth transitions
+
+Use carefully designed transitions.
+
+Possible effects:
+- Fade.
+- Slide.
+- Subtle scale.
+- Layered movement.
+- Scroll-triggered reveals.
+- Staggered card appearances.
+
+Animations must be smooth, consistent, and restrained.
+
+Do not introduce flickering.
+
+Do not continuously animate every element.
+
+Do not make the website feel like a gaming interface.
+
+### D. Interactive components
+
+Where relevant, include:
+- Clickable cards.
+- Expandable explanations.
+- Timelines.
+- Comparison diagrams.
+- Learning-path explorers.
+- Progress visualizations.
+- Simulated terminal.
+- Workflow diagrams.
+- External resource links.
+- Interactive content reveals.
+
+Every visible interactive control must perform its intended action.
+
+Do not create decorative buttons that do nothing.
+
+### E. Presentation controls
+
+Include a clean control bar with:
+- Previous.
+- Next.
+- Current slide / total slides.
+- Progress.
+- Overview.
+- Full-screen option.
+
+The control bar should not dominate the visual design.
+
+---
+
+# 7. VISUAL DESIGN SYSTEM
+
+The visual theme must be derived from the MLSC Study Groups reference website.
+
+Do not invent a completely unrelated design system.
+
+Inspect the reference and extract its actual design characteristics.
+
+Implement a consistent design system with:
+
+- Primary background.
+- Secondary background.
+- Accent colors.
+- Typography.
+- Heading scale.
+- Body text scale.
+- Card design.
+- Border treatment.
+- Shadows.
+- Radius.
+- Spacing.
+- Iconography.
+- Section transitions.
+
+The final website must preserve the recognizable visual identity of the study-group reference.
+
+### Typography
+
+Use a modern, professional sans-serif font.
+
+Maintain:
+- Strong title hierarchy.
+- Readable body text.
+- Clear section labels.
+- Good line spacing.
+- Appropriate text contrast.
+
+Avoid oversized text that pushes other content off-screen.
+
+### Layout
+
+Use:
+- Strong visual hierarchy.
+- Consistent alignment.
+- Balanced whitespace.
+- Meaningful composition.
+- Responsive card layouts.
+- Full-screen presentation sections.
+
+Avoid:
+- Excessive rounded cards.
+- Unnecessary gradients.
+- Random floating shapes.
+- Too many colors.
+- Dense paragraphs.
+- Repeated layouts on every slide.
+
+Every section should have a recognizable visual identity while remaining part of one consistent presentation.
+
+### Microsoft branding
+
+Use Microsoft-inspired branding carefully.
+
+Use official logos only when appropriate and available.
+
+Do not create inaccurate Microsoft logos.
+
+Do not use the Microsoft logo as a substitute for the MLSC Study Groups identity.
+
+Maintain proper distinction between:
+- Microsoft.
+- Microsoft Learn.
+- Microsoft Learn Student Community.
+- MLSC Study Groups.
+
+---
+
+# 8. IMAGE AND GRAPHIC REQUIREMENTS
+
+Use visuals to explain ideas rather than decorate empty spaces.
+
+Prefer:
+- Technology illustrations.
+- Cloud architecture.
+- Learning journey diagrams.
+- AI workflow graphics.
+- Developer ecosystem diagrams.
+- Certification visualizations.
+- Student collaboration illustrations.
+- Agentic AI concepts.
+
+Use official assets where possible.
+
+If assets cannot be loaded externally, use original SVG illustrations and CSS-based visualizations.
+
+Do not rely on broken image URLs.
+
+Do not use random stock photographs on every slide.
+
+Do not use incorrect product logos.
+
+For important technical concepts, prioritize custom diagrams over generic images.
+
+All graphics must be consistent with the reference design system.
+
+---
+
+# 9. CONTENT ACCURACY AND RESEARCH RULES
+
+Accuracy is essential because this presentation will be delivered to students.
+
+Use official Microsoft documentation as the primary source.
+
+Useful references:
+
+Microsoft Learn:
+https://learn.microsoft.com/training/
+
+Microsoft Credentials:
+https://learn.microsoft.com/credentials/
+
+Microsoft Student Hub:
+https://learn.microsoft.com/training/student-hub/
+
+Azure for Students:
+https://azure.microsoft.com/en-in/free/students/
+
+GitHub Student Developer Pack:
+https://education.github.com/pack
+
+AI Skills Navigator:
+https://aiskillsnavigator.microsoft.com/
+
+Microsoft Foundry:
+https://azure.microsoft.com/en-in/products/ai-foundry/
+
+Microsoft Copilot Studio:
+https://www.microsoft.com/microsoft-copilot/microsoft-copilot-studio
+
+Verify product names and capabilities before presenting them.
+
+Do not:
+- Invent Microsoft benefits.
+- Invent voucher campaigns.
+- Invent examination dates.
+- Invent free credits.
+- Invent certification requirements.
+- Confuse learning achievements with professional credentials.
+- Describe discontinued products as current.
+- Present speculative AI capabilities as existing features.
+
+Where information is time-sensitive, provide a source link and clearly indicate that availability may change.
+
+---
+
+# 10. RESPONSIVE DESIGN
+
+The website must work on:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Desktop is the primary presentation environment.
+
+However, mobile should remain usable.
+
+Requirements:
+- No horizontal overflow.
+- Proper text wrapping.
+- Responsive card layouts.
+- Touch-friendly controls.
+- Appropriate font sizes.
+- Proper image scaling.
+- Accessible navigation.
+
+Do not simply shrink the desktop design to fit a phone.
+
+Adapt the composition for smaller screens.
+
+---
+
+# 11. PERFORMANCE AND CODE QUALITY
+
+Build a well-structured, maintainable artifact.
+
+Requirements:
+
+- Reusable slide components.
+- Shared design tokens.
+- Consistent component styling.
+- Clean React state management.
+- No unnecessary re-renders.
+- Stable animation behavior.
+- No flickering images.
+- No layout jumps.
+- No broken navigation.
+- No console errors.
+- No missing assets.
+- No nonfunctional controls.
+
+Prefer CSS transforms and opacity for transitions.
+
+Respect reduced-motion preferences.
+
+Avoid unnecessary dependencies.
+
+Keep the implementation efficient.
+
+---
+
+# 12. IMPLEMENTATION WORKFLOW
+
+Follow this order.
+
+### PHASE 1 — REFERENCE ANALYSIS
+
+Open both reference websites.
+
+Inspect their layouts, interactions, and visual identity.
+
+Identify the presentation structure from Reference 1 and the study-group design language from Reference 2.
+
+Do not begin implementation before completing this analysis.
+
+### PHASE 2 — DESIGN SYSTEM
+
+Establish the visual system based on the second reference.
+
+Determine:
+- Colors.
+- Typography.
+- Layout.
+- Navigation.
+- Cards.
+- Backgrounds.
+- Animations.
+- Component styles.
+
+### PHASE 3 — PRESENTATION ARCHITECTURE
+
+Create all 18 slides.
+
+Organize them into the eight sections.
+
+Ensure the content follows the exact sequence specified in this prompt.
+
+### PHASE 4 — INTERACTION IMPLEMENTATION
+
+Implement navigation, slide transitions, interactive cards, diagrams, resource links, terminal simulation, and presentation controls.
+
+### PHASE 5 — CONTENT INTEGRATION
+
+Add all presentation content.
+
+Maintain beginner-friendly explanations.
+
+Avoid unnecessary paragraphs.
+
+Make every slide easy to understand while presenting.
+
+### PHASE 6 — TESTING
+
+Test:
+- Every slide.
+- Previous and next navigation.
+- Keyboard controls.
+- Section navigation.
+- Interactive cards.
+- External links.
+- Animations.
+- Responsive layouts.
+- Full-screen behavior.
+- Content overflow.
+- Image loading.
+- Presentation continuity.
+
+### PHASE 7 — FINAL POLISH
+
+Compare the final artifact visually against both reference websites.
+
+Ask yourself:
+
+1. Does the presentation experience reflect Reference 1?
+2. Does the design language reflect Reference 2?
+3. Does it feel like an authentic MLSC Study Groups presentation?
+4. Are all 18 slides implemented?
+5. Are all interactions functional?
+6. Is the information technically correct?
+7. Is the presentation suitable for a live student session?
+8. Does it feel professionally designed rather than AI-generated from a generic template?
+
+Fix all visible issues before considering the work complete.
+
+---
+
+# 13. STRICT DESIGN AND IMPLEMENTATION RESTRICTIONS
+
+Do not produce:
+- A generic PowerPoint-style website.
+- A plain vertical article with headings.
+- A static collection of 18 cards.
+- A generic dashboard unrelated to the references.
+- A basic HTML page with only text and buttons.
+- A website with decorative but nonfunctional interactions.
+- A generic Microsoft blue template that ignores the study-group reference.
+
+Do not skip any of the 18 slides.
+
+Do not remove the Agentic AI section.
+
+Do not merge the voucher section into an unrelated slide.
+
+Do not omit the student benefits.
+
+Do not omit the command-line demonstration.
+
+Do not invent speaker information.
+
+Do not invent current voucher opportunities.
+
+Do not claim that you inspected a reference if you could not access it.
+
+The content and the visual experience are equally important.
+
+---
+
+# 14. FINAL EXPECTED RESULT
+
+Deliver a complete, working Claude Artifact.
+
+The final experience should resemble a professionally produced interactive technology-event presentation.
+
+It should have:
+
+- A memorable opening.
+- A clear learning journey.
+- An accurate MLSC Study Groups visual identity.
+- The interaction quality of the GitHub Dev Days reference.
+- Eighteen complete slides.
+- Eight organized sections.
+- Interactive learning and technology explorers.
+- A practical Microsoft Learn demonstration.
+- A certification and voucher explanation.
+- Student benefit exploration.
+- Developer tool demonstrations.
+- A visually compelling Agentic AI finale.
+- A professional closing and Q&A.
+
+The audience should leave with a clear understanding of how to start learning, where to find opportunities, how to develop practical skills, and how to prepare for the future of technology.
+
+**FINAL CREATIVE DIRECTION:**
+
+Make this feel like an interactive technology experience, not a presentation that happens to be hosted on a website.
+
+Prioritize reference accuracy, meaningful interaction, visual consistency, educational clarity, and professional execution.
+
+Start by inspecting the two reference websites. Then build the complete artifact, not merely a proposal or a preview.

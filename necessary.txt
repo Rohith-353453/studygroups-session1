@@ -1,0 +1,25 @@
+Perform a complete quality review of the existing artifact.
+
+Do not redesign it from scratch or remove any implemented content.
+
+Compare the current artifact against both original reference websites again.
+
+Focus on improving the actual visual fidelity to the MLSC Study Groups reference and the interactive presentation experience of the GitHub Dev Days reference.
+
+Identify and fix:
+- Missing visual details.
+- Incorrect colors and typography.
+- Generic slide layouts.
+- Weak section transitions.
+- Missing interactive behavior.
+- Inconsistent spacing.
+- Nonfunctional controls.
+- Content overflow.
+- Missing slides.
+- Broken resource links.
+
+Make the presentation feel like a professionally designed technology event experience.
+
+Preserve all 18 slides and all eight sections.
+
+Do not just describe the improvements. Implement them directly in the existing Artifact and verify that they work.
