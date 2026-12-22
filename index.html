@@ -3733,16 +3733,6 @@
             <div data-r style="--i:0"><span class="badge"><img class="logo" src="assets/mlsc-logo.png" width="34" height="34" alt="Microsoft Learn Student Community logo"><b>SESSION 1</b>MLSC Study Groups · Winter learning
                 series</span></div>
             <h1 class="t-hero" data-r style="--i:1">Microsoft Learn &amp; the future of technology</h1>
-            <div class="words" data-r style="--i:2">
-              <span>Discover.</span><span>Learn.</span><span>Practice.</span><span>Earn.</span><span>Build.</span><span>Evolve.</span>
-            </div>
-            <div class="row" data-r style="--i:3">
-              <button class="btn" data-go="1">Start exploring <i data-lucide="arrow-right"></i></button>
-              <button class="btn ghost" data-act="overview"><i data-lucide="layout-grid"></i> See all 8
-                sections</button>
-            </div>
-            <p class="muted" data-r style="--i:4;font-size:13.5px"><i data-lucide="mouse"></i> Scroll, <kbd>←</kbd> <kbd>→</kbd> or <kbd>Space</kbd>
-              to move · <kbd>F</kbd> full screen · <kbd>O</kbd> overview</p>
           </div>
           <div data-r style="--i:2">
             <svg viewBox="0 0 600 470" width="100%"
@@ -3845,7 +3835,7 @@
         <div class="spk">
           <div class="photo" id="photo" data-r>
             <img id="photoImg" alt="Rohith Dega" hidden>
-            <label for="photoIn"><i data-lucide="image-plus"></i><span id="photoTxt">Add speaker photo</span><input
+            <label for="photoIn" style="display:none"><i data-lucide="image-plus"></i><span id="photoTxt">Add speaker photo</span><input
                 type="file" id="photoIn" accept="image/*"></label>
           </div>
           <div class="lead">
@@ -3862,9 +3852,16 @@
                 <p contenteditable data-k="about" class="ph">Hosted GitHub Dev Days Tirupati and gave its interactive keynote, "Behind the AI: LLMs, RAG &amp; GitHub Copilot"</p>
               </div>
             </div>
-            <div class="row" data-r style="--i:4">
+            <div class="row" data-r style="--i:4;align-items:center;gap:20px;margin-top:8px">
+              <div style="display:flex;align-items:center;gap:14px;padding:10px 16px 10px 10px;background:#fff;border:1px solid rgba(15,23,42,0.10);border-radius:16px;box-shadow:0 8px 24px rgba(15,23,42,0.08)">
+                <img src="assets/qr.png" alt="Scan QR code to connect on LinkedIn" style="width:116px;height:116px;object-fit:contain;border-radius:10px;background:#fff;border:1px solid rgba(15,23,42,0.06);padding:4px;display:block">
+                <div style="display:flex;flex-direction:column;gap:6px">
+                  <span style="font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#0a66c2">Scan to connect</span>
+                  <span style="font-size:15px;font-weight:700;color:#0f172a;line-height:1.2">LinkedIn Profile</span>
+                  <span style="font-size:12.5px;color:#475569;line-height:1.3">Point your camera<br>at the QR code</span>
+                </div>
+              </div>
               <a class="btn ghost" id="spkLink" target="_blank" rel="noopener"><i data-lucide="linkedin"></i> <span>Connect on LinkedIn</span></a>
-              <span class="pill"><i data-lucide="pencil"></i> Click any text to edit it</span>
             </div>
           </div>
         </div>
@@ -4326,7 +4323,7 @@
   </main>
 
   <!-- ============ CONTROL BAR ============ -->
-  <nav id="bar" aria-label="Presentation controls">
+  <nav id="bar" aria-label="Presentation controls" style="display:none">
     <button id="prev" aria-label="Previous slide"><i data-lucide="chevron-left"></i></button>
     <button id="home" aria-label="Go to opening"><i data-lucide="home"></i></button>
     <div class="mid">
